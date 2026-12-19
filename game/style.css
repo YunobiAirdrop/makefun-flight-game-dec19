@@ -1,0 +1,19 @@
+/* LANTERNPOST fills the desktop window; the canvas does the rest. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #101826;
+}
+#game {
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+}
+noscript {
+  color: #f7ecd2;
+  font-family: Georgia, serif;
+  padding: 2rem;
+  display: block;
+}
